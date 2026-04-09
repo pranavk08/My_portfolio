@@ -16,10 +16,10 @@ export default function Contact() {
           className="flex flex-col justify-center"
         >
           <h2 className="text-5xl md:text-7xl font-bold tracking-tight mb-6 leading-tight">
-            Let's work<br/>together.
+            Let&apos;s work<br/>together.
           </h2>
           <p className="text-zinc-400 font-light text-lg mb-10 max-w-md leading-relaxed">
-            I'm currently available for full-time opportunities and interesting freelance projects. If you have a project that needs some creative touch, I'd love to hear about it.
+            I&apos;m currently available for full-time opportunities and interesting freelance projects. If you have a project that needs some creative touch, I&apos;d love to hear about it.
           </p>
           
           <div className="flex flex-col gap-6 mb-10">
